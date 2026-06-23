@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JRZIN - Livros de Ficção</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+}
+
+header{
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1507842217343-583bb7270b66');
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+color:#FFD700;
+}
+
+.hero p{
+font-size:1.3rem;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+background:#25D366;
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:10px;
+font-size:1.1rem;
+}
+
+section{
+padding:60px 20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#FFD700;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#222;
+padding:20px;
+border-radius:15px;
+width:250px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.preco{
+font-size:1.3rem;
+color:#25D366;
+margin-top:10px;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="hero">
+<h1>JRZIN</h1>
+<p>Histórias que levam você além da imaginação.</p>
+<a class="btn" href="https://wa.me/5581988717524">
+Comprar pelo WhatsApp
+</a>
+</div>
+</header>
+
+<section>
+<h2>Livros em Destaque</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://via.placeholder.com/250x350" alt="">
+<h3>Livro 1</h3>
+<p>Aventura incrível.</p>
+<div class="preco">R$ 39,90</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250x350" alt="">
+<h3>Livro 2</h3>
+<p>Mistério e emoção.</p>
+<div class="preco">R$ 49,90</div>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/250x350" alt="">
+<h3>Livro 3</h3>
+<p>Fantasia épica.</p>
+<div class="preco">R$ 59,90</div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Por que comprar na JRZIN?</h2>
+<div class="cards">
+
+<div class="card">
+<h3>📚 Qualidade</h3>
+<p>Livros selecionados.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Entrega</h3>
+<p>Envio rápido.</p>
+</div>
+
+<div class="card">
+<h3>💬 Suporte</h3>
+<p>Atendimento pelo WhatsApp.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>JRZIN - Livros de Ficção</p>
+<p>WhatsApp: (81) 98871-7524</p>
+</footer>
+
+</body>
+</html>
